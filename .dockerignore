@@ -1,0 +1,22 @@
+# Fichiers temporaires / OS
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# IDE / éditeurs
+.vscode/
+.idea/
+
+# Node / dépendances locales
+node_modules/
+
+# Env / secrets
+.env
+
+# Docker output
+*.tar
